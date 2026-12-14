@@ -1,4 +1,4 @@
-# AutoPi Racer – Autonomous RC Car Project
+# TerraCore – Autonomous RC Car Project
 
 **AutoPi Racer** is an autonomous RC car built on a **Raspberry Pi 3 B+**, designed as a hands-on learning platform for robotics and embedded systems using Python.
 
