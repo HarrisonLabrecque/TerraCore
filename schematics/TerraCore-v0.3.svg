@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1600 1132">
 <rect x="0" y="0" width="1600" height="1132" fill="white" stroke="none" stroke-width="2"/>
-<text x="48" y="48" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">TERRACORE     /     AUTOPI RACER                                      MODULE WIRING     •     SRC/</text>
+<text x="48" y="48" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">TERRACORE     /     ROS 2 HUMBLE       •       v0.3.0       /       MODULE WIRING</text>
 <text x="48" y="99" fill="#142e44" font-family="DejaVu Sans" font-size="36" font-weight="700" text-anchor="start">Four-wheel drive with ultrasonic sensing</text>
-<text x="1552" y="50" fill="#142e44" font-family="DejaVu Sans" font-size="21" font-weight="700" text-anchor="end">02   /   02</text>
+<text x="1552" y="50" fill="#142e44" font-family="DejaVu Sans" font-size="21" font-weight="700" text-anchor="end">01   /   01</text>
 <text x="1552" y="96" fill="#53697b" font-family="DejaVu Sans" font-size="18" font-weight="400" text-anchor="end">BCM GPIO   /   physical header pin</text>
 <rect x="48" y="140" width="306" height="532" fill="white" stroke="#142e44" stroke-width="2"/>
 <rect x="48" y="140" width="306" height="44" fill="#142e44" stroke="none" stroke-width="2"/>
-<text x="64" y="169" fill="white" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">A1   Raspberry Pi 3 B+</text>
+<text x="64" y="169" fill="white" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">A1   Raspberry Pi 4B</text>
 <rect x="644" y="140" width="370" height="532" fill="white" stroke="#142e44" stroke-width="2"/>
 <rect x="644" y="140" width="370" height="44" fill="#142e44" stroke="none" stroke-width="2"/>
 <text x="660" y="169" fill="white" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">A2   LK Cokiono 4WD shield</text>
@@ -162,7 +162,7 @@
 <path d="M1086 697 L1094 697" stroke="#142e44" stroke-width="2"/>
 <circle cx="1110" cy="675" r="6" stroke="#142e44" stroke-width="2" fill="white"/>
 <text x="1128" y="681" fill="#142e44" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">J1 −    Common ground</text>
-<text x="1080" y="576" fill="#142e44" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">Power the Pi via micro-USB.</text>
+<text x="1080" y="576" fill="#142e44" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">Power the Pi via USB-C.</text>
 <text x="1080" y="603" fill="#53697b" font-family="DejaVu Sans" font-size="17" font-weight="400" text-anchor="start">Match J1 to the driver and motor ratings.</text>
 <rect x="48" y="730" width="734" height="254" fill="white" stroke="#142e44" stroke-width="2"/>
 <rect x="48" y="730" width="734" height="44" fill="#142e44" stroke="none" stroke-width="2"/>
@@ -226,6 +226,6 @@
 <path d="M48 1040 L1552 1040" stroke="#c6d5dd" stroke-width="2"/>
 <text x="48" y="1070" fill="#ac421d" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">Verify A2 before wiring</text>
 <text x="304" y="1070" fill="#142e44" font-family="DejaVu Sans" font-size="18" font-weight="400" text-anchor="start">Confirm terminal order, logic supply, 3.3 V input compatibility and enable configuration against the exact board.</text>
-<text x="48" y="1104" fill="#53697b" font-family="DejaVu Sans" font-size="16" font-weight="400" text-anchor="start">HarrisonLabrecque/TerraCore   •   b3656d1   /   src/direction.py, fsm.py, sensor.py   +   README.md</text>
+<text x="48" y="1104" fill="#53697b" font-family="DejaVu Sans" font-size="16" font-weight="400" text-anchor="start">HarrisonLabrecque/TerraCore   •   src/terracore/terracore/core.py   +   board.py</text>
 <text x="1552" y="1104" fill="#53697b" font-family="DejaVu Sans" font-size="16" font-weight="700" text-anchor="end">Design reference   /   untested</text>
 </svg>

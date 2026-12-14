@@ -1,0 +1,23 @@
+# colcon output
+/build/
+/install/
+/log/
+**/COLCON_IGNORE.tmp
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+# Local rover data and ROS recordings
+.ros/
+robot_log.csv
+simulation.csv
+hardware.csv
+rosbag2_*/
+# Local settings
+.env
+.DS_Store
+Thumbs.db
