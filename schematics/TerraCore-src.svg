@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1600 1132">
 <rect x="0" y="0" width="1600" height="1132" fill="white" stroke="none" stroke-width="2"/>
-<text x="48" y="48" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">TERRACORE     /     AUTOPI RACER                                      MODULE WIRING     •     PROTOTYPE/</text>
-<text x="48" y="99" fill="#142e44" font-family="DejaVu Sans" font-size="36" font-weight="700" text-anchor="start">Original four-wheel drive with Wiimote control</text>
-<text x="1552" y="50" fill="#142e44" font-family="DejaVu Sans" font-size="21" font-weight="700" text-anchor="end">01   /   02</text>
+<text x="48" y="48" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">TERRACORE     /     AUTOPI RACER                                      MODULE WIRING     •     SRC/</text>
+<text x="48" y="99" fill="#142e44" font-family="DejaVu Sans" font-size="36" font-weight="700" text-anchor="start">Four-wheel drive with ultrasonic sensing</text>
+<text x="1552" y="50" fill="#142e44" font-family="DejaVu Sans" font-size="21" font-weight="700" text-anchor="end">02   /   02</text>
 <text x="1552" y="96" fill="#53697b" font-family="DejaVu Sans" font-size="18" font-weight="400" text-anchor="end">BCM GPIO   /   physical header pin</text>
 <rect x="48" y="140" width="306" height="532" fill="white" stroke="#142e44" stroke-width="2"/>
 <rect x="48" y="140" width="306" height="44" fill="#142e44" stroke="none" stroke-width="2"/>
@@ -26,10 +26,10 @@
 <path d="M1050 228 L1100 228" stroke="#142e44" stroke-width="2"/>
 <path d="M1100 228 L1100 260" stroke="#142e44" stroke-width="2"/>
 <path d="M1100 260 L1140 260" stroke="#142e44" stroke-width="2"/>
-<text x="68" y="282" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 27   /   pin 13</text>
+<text x="68" y="282" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 18   /   pin 12</text>
 <path d="M354 276 L644 276" stroke="#245c9a" stroke-width="3"/>
-<text x="499" y="270" fill="#245c9a" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M1_BWD</text>
-<text x="665" y="282" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M1  backward</text>
+<text x="499" y="270" fill="#245c9a" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M1_REV</text>
+<text x="665" y="282" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M1  reverse</text>
 <text x="992" y="282" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="400" text-anchor="end">OUT 2</text>
 <circle cx="354" cy="276" r="3" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
 <circle cx="644" cy="276" r="3" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
@@ -44,7 +44,7 @@
 <text x="1260" y="267" fill="#142e44" font-family="DejaVu Sans" font-size="22" font-weight="700" text-anchor="start">M1    Front left</text>
 <path d="M49 300 L353 300" stroke="#c6d5dd" stroke-width="1"/>
 <path d="M645 300 L1013 300" stroke="#c6d5dd" stroke-width="1"/>
-<text x="68" y="330" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 6   /   pin 31</text>
+<text x="68" y="330" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 24   /   pin 18</text>
 <path d="M354 324 L644 324" stroke="#007669" stroke-width="3"/>
 <text x="499" y="318" fill="#007669" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M2_FWD</text>
 <text x="665" y="330" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M2  forward</text>
@@ -57,10 +57,10 @@
 <path d="M1050 308 L1100 308" stroke="#142e44" stroke-width="2"/>
 <path d="M1100 308 L1100 340" stroke="#142e44" stroke-width="2"/>
 <path d="M1100 340 L1140 340" stroke="#142e44" stroke-width="2"/>
-<text x="68" y="362" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 5   /   pin 29</text>
+<text x="68" y="362" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 25   /   pin 22</text>
 <path d="M354 356 L644 356" stroke="#245c9a" stroke-width="3"/>
-<text x="499" y="350" fill="#245c9a" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M2_BWD</text>
-<text x="665" y="362" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M2  backward</text>
+<text x="499" y="350" fill="#245c9a" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M2_REV</text>
+<text x="665" y="362" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M2  reverse</text>
 <text x="992" y="362" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="400" text-anchor="end">OUT 2</text>
 <circle cx="354" cy="356" r="3" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
 <circle cx="644" cy="356" r="3" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
@@ -75,7 +75,7 @@
 <text x="1260" y="347" fill="#142e44" font-family="DejaVu Sans" font-size="22" font-weight="700" text-anchor="start">M2    Rear left</text>
 <path d="M49 380 L353 380" stroke="#c6d5dd" stroke-width="1"/>
 <path d="M645 380 L1013 380" stroke="#c6d5dd" stroke-width="1"/>
-<text x="68" y="410" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 23   /   pin 16</text>
+<text x="68" y="410" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 22   /   pin 15</text>
 <path d="M354 404 L644 404" stroke="#007669" stroke-width="3"/>
 <text x="499" y="398" fill="#007669" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M3_FWD</text>
 <text x="665" y="410" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M3  forward</text>
@@ -88,10 +88,10 @@
 <path d="M1050 388 L1100 388" stroke="#142e44" stroke-width="2"/>
 <path d="M1100 388 L1100 420" stroke="#142e44" stroke-width="2"/>
 <path d="M1100 420 L1140 420" stroke="#142e44" stroke-width="2"/>
-<text x="68" y="442" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 22   /   pin 15</text>
+<text x="68" y="442" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 23   /   pin 16</text>
 <path d="M354 436 L644 436" stroke="#245c9a" stroke-width="3"/>
-<text x="499" y="430" fill="#245c9a" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M3_BWD</text>
-<text x="665" y="442" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M3  backward</text>
+<text x="499" y="430" fill="#245c9a" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M3_REV</text>
+<text x="665" y="442" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M3  reverse</text>
 <text x="992" y="442" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="400" text-anchor="end">OUT 2</text>
 <circle cx="354" cy="436" r="3" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
 <circle cx="644" cy="436" r="3" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
@@ -106,7 +106,7 @@
 <text x="1260" y="427" fill="#142e44" font-family="DejaVu Sans" font-size="22" font-weight="700" text-anchor="start">M3    Front right</text>
 <path d="M49 460 L353 460" stroke="#c6d5dd" stroke-width="1"/>
 <path d="M645 460 L1013 460" stroke="#c6d5dd" stroke-width="1"/>
-<text x="68" y="490" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 12   /   pin 32</text>
+<text x="68" y="490" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 26   /   pin 37</text>
 <path d="M354 484 L644 484" stroke="#007669" stroke-width="3"/>
 <text x="499" y="478" fill="#007669" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M4_FWD</text>
 <text x="665" y="490" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M4  forward</text>
@@ -119,10 +119,10 @@
 <path d="M1050 468 L1100 468" stroke="#142e44" stroke-width="2"/>
 <path d="M1100 468 L1100 500" stroke="#142e44" stroke-width="2"/>
 <path d="M1100 500 L1140 500" stroke="#142e44" stroke-width="2"/>
-<text x="68" y="522" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 13   /   pin 33</text>
+<text x="68" y="522" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 16   /   pin 36</text>
 <path d="M354 516 L644 516" stroke="#245c9a" stroke-width="3"/>
-<text x="499" y="510" fill="#245c9a" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M4_BWD</text>
-<text x="665" y="522" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M4  backward</text>
+<text x="499" y="510" fill="#245c9a" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">M4_REV</text>
+<text x="665" y="522" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M4  reverse</text>
 <text x="992" y="522" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="400" text-anchor="end">OUT 2</text>
 <circle cx="354" cy="516" r="3" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
 <circle cx="644" cy="516" r="3" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
@@ -135,10 +135,14 @@
 <circle cx="1164" cy="500" r="24" stroke="#142e44" stroke-width="2" fill="white"/>
 <text x="1164" y="507" fill="#142e44" font-family="DejaVu Sans" font-size="20" font-weight="700" text-anchor="middle">M</text>
 <text x="1260" y="507" fill="#142e44" font-family="DejaVu Sans" font-size="22" font-weight="700" text-anchor="start">M4    Rear right</text>
-<text x="68" y="565" fill="#007669" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">Wiimote via Bluetooth</text>
-<text x="68" y="595" fill="#53697b" font-family="DejaVu Sans" font-size="17" font-weight="400" text-anchor="start">No wired control input</text>
-<text x="665" y="565" fill="#007669" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">Speed via direction inputs</text>
-<text x="665" y="595" fill="#53697b" font-family="DejaVu Sans" font-size="17" font-weight="400" text-anchor="start">No separate enable GPIO</text>
+<text x="68" y="565" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 12   /   pin 32</text>
+<path d="M354 559 L644 559" stroke="#007669" stroke-width="3"/>
+<text x="499" y="553" fill="#007669" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">PWM  •  1 kHz</text>
+<text x="665" y="565" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">EN left   /   M1 + M2</text>
+<text x="68" y="597" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 13   /   pin 33</text>
+<path d="M354 591 L644 591" stroke="#007669" stroke-width="3"/>
+<text x="499" y="585" fill="#007669" font-family="DejaVu Sans" font-size="15" font-weight="700" text-anchor="middle">PWM  •  1 kHz</text>
+<text x="665" y="597" fill="#007669" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">EN right   /   M3 + M4</text>
 <text x="68" y="646" fill="#142e44" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">GND   /   pin 6</text>
 <path d="M354 640 L644 640" stroke="#142e44" stroke-width="2"/>
 <circle cx="499" cy="640" r="4" stroke="#142e44" stroke-width="2" fill="#142e44"/>
@@ -160,26 +164,68 @@
 <text x="1128" y="681" fill="#142e44" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">J1 −    Common ground</text>
 <text x="1080" y="576" fill="#142e44" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">Power the Pi via micro-USB.</text>
 <text x="1080" y="603" fill="#53697b" font-family="DejaVu Sans" font-size="17" font-weight="400" text-anchor="start">Match J1 to the driver and motor ratings.</text>
-<rect x="48" y="730" width="724" height="254" fill="white" stroke="#142e44" stroke-width="2"/>
-<rect x="48" y="730" width="724" height="44" fill="#142e44" stroke="none" stroke-width="2"/>
-<text x="64" y="759" fill="white" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">01    Forward motion and motor polarity</text>
-<rect x="800" y="730" width="752" height="254" fill="white" stroke="#142e44" stroke-width="2"/>
-<rect x="800" y="730" width="752" height="44" fill="#142e44" stroke="none" stroke-width="2"/>
-<text x="816" y="759" fill="white" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">02    Changing to the src wiring</text>
-<text x="70" y="813" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="400" text-anchor="start">Wiimote UP calls Direction.forward(). The code then</text>
-<text x="70" y="848" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="400" text-anchor="start">calls Motor.backward() on all four channels.</text>
-<text x="70" y="883" fill="#007669" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">UP drives GPIO 27, 5, 22 and 13.</text>
-<text x="70" y="918" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="400" text-anchor="start">DOWN drives GPIO 17, 6, 23 and 12.</text>
-<text x="70" y="953" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="400" text-anchor="start">Check wheel direction with the chassis raised.</text>
-<text x="822" y="813" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="400" text-anchor="start">The prototype does not create any sensor objects.</text>
-<text x="822" y="848" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="400" text-anchor="start">Disconnect the original motor wiring before switching.</text>
-<text x="822" y="883" fill="#007669" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">GPIO 5 and 6 become right sensor TRIG and ECHO.</text>
-<text x="822" y="918" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="400" text-anchor="start">GPIO 12 and 13 become left and right PWM enables.</text>
-<text x="822" y="953" fill="#142e44" font-family="DejaVu Sans" font-size="19" font-weight="400" text-anchor="start">The front-right pair also reverses order.</text>
-<text x="48" y="1018" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">M1–M4 identify wheel positions on this drawing. The prototype code names each wheel by position.</text>
+<rect x="48" y="730" width="734" height="254" fill="white" stroke="#142e44" stroke-width="2"/>
+<rect x="48" y="730" width="734" height="44" fill="#142e44" stroke="none" stroke-width="2"/>
+<text x="64" y="759" fill="white" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">S1   HC-SR04   /   front left</text>
+<rect x="587" y="791" width="172" height="169" fill="#f0f6f8" stroke="#142e44" stroke-width="2"/>
+<text x="607" y="820" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">VCC</text>
+<text x="66" y="820" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">A1   5 V / pin 2</text>
+<path d="M252 814 L587 814" stroke="#ac421d" stroke-width="2.5"/>
+<text x="607" y="861" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">TRIG</text>
+<text x="66" y="861" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">GPIO 20   /   pin 38</text>
+<path d="M252 855 L587 855" stroke="#007669" stroke-width="2.5"/>
+<text x="607" y="902" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">ECHO</text>
+<text x="66" y="902" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">GPIO 21   /   pin 40</text>
+<path d="M252 896 L587 896" stroke="#245c9a" stroke-width="2.5"/>
+<text x="607" y="943" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">GND</text>
+<path d="M587 937 L544 937" stroke="#142e44" stroke-width="2"/>
+<path d="M544 937 L544 949" stroke="#142e44" stroke-width="2"/>
+<path d="M530 949 L558 949" stroke="#142e44" stroke-width="2"/>
+<path d="M535 954 L553 954" stroke="#142e44" stroke-width="2"/>
+<path d="M540 959 L548 959" stroke="#142e44" stroke-width="2"/>
+<circle cx="338" cy="896" r="4" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
+<path d="M338 896 L338 948" stroke="#245c9a" stroke-width="2"/>
+<rect x="330" y="909" width="16" height="32" fill="white" stroke="#245c9a" stroke-width="2"/>
+<path d="M338 948 L338 960" stroke="#142e44" stroke-width="2"/>
+<path d="M324 960 L352 960" stroke="#142e44" stroke-width="2"/>
+<path d="M329 965 L347 965" stroke="#142e44" stroke-width="2"/>
+<path d="M334 970 L342 970" stroke="#142e44" stroke-width="2"/>
+<rect x="434" y="888" width="65" height="16" fill="white" stroke="#245c9a" stroke-width="2"/>
+<text x="412" y="881" fill="#245c9a" font-family="DejaVu Sans" font-size="16" font-weight="700" text-anchor="start">R1   330 Ω</text>
+<text x="364" y="935" fill="#245c9a" font-family="DejaVu Sans" font-size="16" font-weight="700" text-anchor="start">R2   470 Ω</text>
+<rect x="818" y="730" width="734" height="254" fill="white" stroke="#142e44" stroke-width="2"/>
+<rect x="818" y="730" width="734" height="44" fill="#142e44" stroke="none" stroke-width="2"/>
+<text x="834" y="759" fill="white" font-family="DejaVu Sans" font-size="19" font-weight="700" text-anchor="start">S2   HC-SR04   /   front right</text>
+<rect x="1357" y="791" width="172" height="169" fill="#f0f6f8" stroke="#142e44" stroke-width="2"/>
+<text x="1377" y="820" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">VCC</text>
+<text x="836" y="820" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">A1   5 V / pin 2</text>
+<path d="M1022 814 L1357 814" stroke="#ac421d" stroke-width="2.5"/>
+<text x="1377" y="861" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">TRIG</text>
+<text x="836" y="861" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">GPIO 5   /   pin 29</text>
+<path d="M1022 855 L1357 855" stroke="#007669" stroke-width="2.5"/>
+<text x="1377" y="902" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">ECHO</text>
+<text x="836" y="902" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">GPIO 6   /   pin 31</text>
+<path d="M1022 896 L1357 896" stroke="#245c9a" stroke-width="2.5"/>
+<text x="1377" y="943" fill="#142e44" font-family="DejaVu Sans" font-size="17" font-weight="700" text-anchor="start">GND</text>
+<path d="M1357 937 L1314 937" stroke="#142e44" stroke-width="2"/>
+<path d="M1314 937 L1314 949" stroke="#142e44" stroke-width="2"/>
+<path d="M1300 949 L1328 949" stroke="#142e44" stroke-width="2"/>
+<path d="M1305 954 L1323 954" stroke="#142e44" stroke-width="2"/>
+<path d="M1310 959 L1318 959" stroke="#142e44" stroke-width="2"/>
+<circle cx="1108" cy="896" r="4" stroke="#245c9a" stroke-width="2" fill="#245c9a"/>
+<path d="M1108 896 L1108 948" stroke="#245c9a" stroke-width="2"/>
+<rect x="1100" y="909" width="16" height="32" fill="white" stroke="#245c9a" stroke-width="2"/>
+<path d="M1108 948 L1108 960" stroke="#142e44" stroke-width="2"/>
+<path d="M1094 960 L1122 960" stroke="#142e44" stroke-width="2"/>
+<path d="M1099 965 L1117 965" stroke="#142e44" stroke-width="2"/>
+<path d="M1104 970 L1112 970" stroke="#142e44" stroke-width="2"/>
+<rect x="1204" y="888" width="65" height="16" fill="white" stroke="#245c9a" stroke-width="2"/>
+<text x="1182" y="881" fill="#245c9a" font-family="DejaVu Sans" font-size="16" font-weight="700" text-anchor="start">R3   330 Ω</text>
+<text x="1134" y="935" fill="#245c9a" font-family="DejaVu Sans" font-size="16" font-weight="700" text-anchor="start">R4   470 Ω</text>
+<text x="48" y="1018" fill="#245c9a" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">Proposed ECHO protection   /   Each 5 V return divides to about 2.94 V. Use 1% resistors. All ground symbols share the same net.</text>
 <path d="M48 1040 L1552 1040" stroke="#c6d5dd" stroke-width="2"/>
 <text x="48" y="1070" fill="#ac421d" font-family="DejaVu Sans" font-size="18" font-weight="700" text-anchor="start">Verify A2 before wiring</text>
 <text x="304" y="1070" fill="#142e44" font-family="DejaVu Sans" font-size="18" font-weight="400" text-anchor="start">Confirm terminal order, logic supply, 3.3 V input compatibility and enable configuration against the exact board.</text>
-<text x="48" y="1104" fill="#53697b" font-family="DejaVu Sans" font-size="16" font-weight="400" text-anchor="start">HarrisonLabrecque/TerraCore   •   b3656d1   /   prototype/directions.py, remote_control.py   +   README.md</text>
+<text x="48" y="1104" fill="#53697b" font-family="DejaVu Sans" font-size="16" font-weight="400" text-anchor="start">HarrisonLabrecque/TerraCore   •   b3656d1   /   src/direction.py, fsm.py, sensor.py   +   README.md</text>
 <text x="1552" y="1104" fill="#53697b" font-family="DejaVu Sans" font-size="16" font-weight="700" text-anchor="end">Design reference   /   untested</text>
 </svg>
